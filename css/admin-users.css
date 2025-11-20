@@ -1,0 +1,10 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 500px;
+    padding-right: 50px;
+}
+
+table tr {
+    text-align: center;
+}
