@@ -102,7 +102,7 @@ async function loadUserProfile() {
             <p><strong>Роли:</strong> ${user.roles.join(", ")}</p>
             <p><strong>Удалён:</strong> ${user.deleted ? "Да" : "Нет"}</p>
 
-           <button class="btn btn-secondary" onclick="goToEdit()">Редактировать профиль</button>
+           <button class="btn btn-primary" onclick="goToEdit()">Редактировать профиль</button>
         </div>
     `;
 
